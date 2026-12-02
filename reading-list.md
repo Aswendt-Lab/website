@@ -12,6 +12,18 @@ The papers the lab is reading and discussing together.
   <tbody>
   <!-- reading-list-entries-start -->
   <tr>
+    <td><time datetime="2026-12-01T22:54:00Z">01 Dec 2026</time></td>
+    <td>Berghoff SA, Spieth L, Vitale S, Schlaphoff L, Zirngibl M, Junker N, et al. <i>Chronic progressive demyelination induces a microglial state with lysosomal dysfunction</i>. <strong>Nat Neurosci</strong>. 2026. [Epub ahead of print].</td>
+    <td><a href="https://doi.org/10.1038/s41593-026-02489-5" target="_blank" rel="noopener noreferrer">DOI</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><time datetime="2026-12-01T22:54:00Z">01 Dec 2026</time></td>
+    <td>Berghoff SA, Spieth L, Vitale S, Schlaphoff L, Zirngibl M, Junker N, et al. <i>Chronic progressive demyelination induces a microglial state with lysosomal dysfunction</i>. <strong>Nat Neurosci</strong>. 2026. [Epub ahead of print].</td>
+    <td><a href="https://doi.org/10.1038/s41593-026-02489-5" target="_blank" rel="noopener noreferrer">DOI</a></td>
+    <td></td>
+  </tr>
+  <tr>
     <td><time datetime="2026-11-27T22:57:19Z">27 Nov 2026</time></td>
     <td>Favre L, Zhang D, Pollo C, Nowacki A. <i>Literature Review on Lesion-Symptom Mapping and Deep Brain Stimulation for Poststroke Spasticity: Restoring a Dysfunctional Network?</i>. <strong>Stereotact Funct Neurosurg</strong>. 2025;103(3):189-200.</td>
     <td><a href="https://doi.org/10.1159/000545888" target="_blank" rel="noopener noreferrer">DOI</a></td>

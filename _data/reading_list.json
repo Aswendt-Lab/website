@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "key": "doi:10.1038/s41593-026-02489-5",
+      "title": "Chronic progressive demyelination induces a microglial state with lysosomal dysfunction",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1038/s41593-026-02489-5"
+        }
+      ],
+      "posted_at": "2026-12-01T22:54:00Z",
+      "message_id": 456,
+      "citation": "Berghoff SA, Spieth L, Vitale S, Schlaphoff L, Zirngibl M, Junker N, et al. Chronic progressive demyelination induces a microglial state with lysosomal dysfunction. Nat Neurosci. 2026. [Epub ahead of print].",
+      "authors": "Berghoff SA, Spieth L, Vitale S, Schlaphoff L, Zirngibl M, Junker N, et al",
+      "journal": "Nat Neurosci",
+      "citation_details": "2026. [Epub ahead of print].",
+      "pmid": "42934349"
+    },
+    {
+      "key": "doi:10.1038/s41593-026-02489-5",
+      "title": "Chronic progressive demyelination induces a microglial state with lysosomal dysfunction",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1038/s41593-026-02489-5"
+        }
+      ],
+      "posted_at": "2026-12-01T22:54:00Z",
+      "message_id": 456,
+      "citation": "Berghoff SA, Spieth L, Vitale S, Schlaphoff L, Zirngibl M, Junker N, et al. Chronic progressive demyelination induces a microglial state with lysosomal dysfunction. Nat Neurosci. 2026. [Epub ahead of print].",
+      "authors": "Berghoff SA, Spieth L, Vitale S, Schlaphoff L, Zirngibl M, Junker N, et al",
+      "journal": "Nat Neurosci",
+      "citation_details": "2026. [Epub ahead of print].",
+      "pmid": "42934349"
+    },
+    {
       "key": "doi:10.1159/000545888",
       "title": "Literature Review on Lesion-Symptom Mapping and Deep Brain Stimulation for Poststroke Spasticity: Restoring a Dysfunctional Network?",
       "links": [
@@ -4817,5 +4851,5 @@
       "citation_details": "2020;94(1):e104."
     }
   ],
-  "updated_at": "2026-11-28T01:56:43Z"
+  "updated_at": "2026-12-02T14:45:42Z"
 }
