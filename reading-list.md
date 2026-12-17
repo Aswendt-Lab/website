@@ -12,6 +12,18 @@ The papers the lab is reading and discussing together.
   <tbody>
   <!-- reading-list-entries-start -->
   <tr>
+    <td><time datetime="2026-12-17T09:07:58Z">17 Dec 2026</time></td>
+    <td>Uchino H, Radit NT, Chen H, Chiang T, Kim A, Lee AG, et al. <i>Temporal and Region-Specific Transcriptomic Profiling Reveals Cholesterol Pathway Modulation by Optogenetic Motor Cortex Stimulation After Stroke</i>. <strong>Stroke</strong>. 2026. [Epub ahead of print].</td>
+    <td><a href="https://doi.org/10.1161/strokeaha.126.055904" target="_blank" rel="noopener noreferrer">DOI</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><time datetime="2026-12-17T09:07:58Z">17 Dec 2026</time></td>
+    <td>Uchino H, Radit NT, Chen H, Chiang T, Kim A, Lee AG, et al. <i>Temporal and Region-Specific Transcriptomic Profiling Reveals Cholesterol Pathway Modulation by Optogenetic Motor Cortex Stimulation After Stroke</i>. <strong>Stroke</strong>. 2026. [Epub ahead of print].</td>
+    <td><a href="https://doi.org/10.1161/strokeaha.126.055904" target="_blank" rel="noopener noreferrer">DOI</a></td>
+    <td></td>
+  </tr>
+  <tr>
     <td><time datetime="2026-12-01T22:54:00Z">01 Dec 2026</time></td>
     <td>Berghoff SA, Spieth L, Vitale S, Schlaphoff L, Zirngibl M, Junker N, et al. <i>Chronic progressive demyelination induces a microglial state with lysosomal dysfunction</i>. <strong>Nat Neurosci</strong>. 2026. [Epub ahead of print].</td>
     <td><a href="https://doi.org/10.1038/s41593-026-02489-5" target="_blank" rel="noopener noreferrer">DOI</a></td>

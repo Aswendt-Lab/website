@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "key": "doi:10.1161/strokeaha.126.055904",
+      "title": "Temporal and Region-Specific Transcriptomic Profiling Reveals Cholesterol Pathway Modulation by Optogenetic Motor Cortex Stimulation After Stroke",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1161/strokeaha.126.055904"
+        }
+      ],
+      "posted_at": "2026-12-17T09:07:58Z",
+      "message_id": 458,
+      "citation": "Uchino H, Radit NT, Chen H, Chiang T, Kim A, Lee AG, et al. Temporal and Region-Specific Transcriptomic Profiling Reveals Cholesterol Pathway Modulation by Optogenetic Motor Cortex Stimulation After Stroke. Stroke. 2026. [Epub ahead of print].",
+      "authors": "Uchino H, Radit NT, Chen H, Chiang T, Kim A, Lee AG, et al",
+      "journal": "Stroke",
+      "citation_details": "2026. [Epub ahead of print].",
+      "pmid": "43182774"
+    },
+    {
+      "key": "doi:10.1161/strokeaha.126.055904",
+      "title": "Temporal and Region-Specific Transcriptomic Profiling Reveals Cholesterol Pathway Modulation by Optogenetic Motor Cortex Stimulation After Stroke",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1161/strokeaha.126.055904"
+        }
+      ],
+      "posted_at": "2026-12-17T09:07:58Z",
+      "message_id": 458,
+      "citation": "Uchino H, Radit NT, Chen H, Chiang T, Kim A, Lee AG, et al. Temporal and Region-Specific Transcriptomic Profiling Reveals Cholesterol Pathway Modulation by Optogenetic Motor Cortex Stimulation After Stroke. Stroke. 2026. [Epub ahead of print].",
+      "authors": "Uchino H, Radit NT, Chen H, Chiang T, Kim A, Lee AG, et al",
+      "journal": "Stroke",
+      "citation_details": "2026. [Epub ahead of print].",
+      "pmid": "43182774"
+    },
+    {
       "key": "doi:10.1038/s41593-026-02489-5",
       "title": "Chronic progressive demyelination induces a microglial state with lysosomal dysfunction",
       "links": [
@@ -4851,5 +4885,5 @@
       "citation_details": "2020;94(1):e104."
     }
   ],
-  "updated_at": "2026-12-02T14:45:42Z"
+  "updated_at": "2026-12-17T14:54:09Z"
 }
