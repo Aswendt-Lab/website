@@ -41,10 +41,24 @@ def request_json(url, params=None):
             if not isinstance(result, dict):
                 raise ValueError("API response is not an object")
             return result
-        except (urllib.error.URLError, TimeoutError, ValueError):
-            if attempt == 4:
-                raise RuntimeError("API request failed after retries; existing website data retained") from None
-            time.sleep(2 ** attempt)
+        except (urllib.error.URLError, TimeoutError, ValueError) as error:
+            delay = 2 ** attempt
+            status = error.code if isinstance(error, urllib.error.HTTPError) else None
+            if status in (429, 503):
+                retry_after = (error.headers or {}).get("Retry-After", "")
+                if re.fullmatch(r"[0-9]{1,3}", retry_after):
+                    delay = max(delay, min(int(retry_after), 120))
+            if attempt == 4 or status in (401, 403):
+                reason = f"HTTP {status}" if status else type(error).__name__
+                auth = "configured" if query.get("api_key") else "missing"
+                hint = ""
+                if status in (401, 403, 429):
+                    hint = " Check the OPENALEX_API_KEY repository secret and OpenAlex request budget."
+                raise RuntimeError(
+                    f"OpenAlex request failed ({reason}, API key {auth}).{hint} "
+                    "Existing website data retained."
+                ) from None
+            time.sleep(delay)
 
 
 def fetch_all(filter_value, get_json=request_json):

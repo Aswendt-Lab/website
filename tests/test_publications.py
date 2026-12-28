@@ -14,6 +14,25 @@ WORK = {'id': 'https://openalex.org/W1', 'doi': 'https://doi.org/10.1234/test', 
 ROW = {'openalex_id': WORK['id'], 'title': 'A study', 'authors': 'Author T', 'year': '2026', 'publication_date': '2026-01-01', 'journal': 'Test Journal', 'doi': '10.1234/test', 'cited_by_count': '0'}
 
 
+class RequestTests(unittest.TestCase):
+    def test_auth_failure_does_not_expose_key(self):
+        error = u.urllib.error.HTTPError(u.API_ROOT + '?api_key=private', 401, 'private', {}, None)
+        with patch.dict(u.os.environ, OPENALEX_API_KEY='private'), \
+                patch.object(u.urllib.request, 'urlopen', side_effect=error) as request:
+            with self.assertRaisesRegex(RuntimeError, 'HTTP 401, API key configured') as caught:
+                u.request_json(u.API_ROOT + '/works')
+            self.assertNotIn('private', str(caught.exception))
+            request.assert_called_once()
+
+    def test_rate_limit_respects_retry_delay(self):
+        import io
+        error = u.urllib.error.HTTPError(u.API_ROOT, 429, '', {'Retry-After': '30'}, None)
+        with patch.object(u.urllib.request, 'urlopen', side_effect=[error, io.BytesIO(b'{}')]), \
+                patch.object(u.time, 'sleep') as sleep:
+            self.assertEqual(u.request_json(u.API_ROOT + '/works'), {})
+            sleep.assert_called_once_with(30)
+
+
 class PaginationTests(unittest.TestCase):
     def test_multiple_pages_include_zero_citation_work(self):
         other = dict(WORK, id='https://openalex.org/W2')
