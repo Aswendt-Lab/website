@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:21:31+00:00",
+  "updated_at": "2026-12-28T16:44:58+00:00",
   "author": {
     "name": "Markus Aswendt",
     "openalex_id": "A5088353298",
@@ -111,6 +111,28 @@
       "open_access_url": "https://doi.org/10.12751/nncn.bc2026.372"
     },
     {
+      "openalex_id": "https://openalex.org/W7162802708",
+      "title": "Dynamic Functional Connectivity Changes in Cortical and Cortico-Striatal Strokes in Mice",
+      "authors": "Mahani FSN, Diedenhofen M, Green C, Wiedermann D, Fink GR, Hoehn M, Aswendt M",
+      "publication_date": "2026-08-27",
+      "journal": "CNS Neuroscience & Therapeutics",
+      "volume": "32",
+      "issue": "8",
+      "pages": "e71114",
+      "doi": "10.1002/cns.71114",
+      "year": 2026,
+      "cited_by_count": 1,
+      "url": "https://doi.org/10.1002/cns.71114",
+      "type": "article",
+      "source_type": "journal",
+      "display_eligible": true,
+      "is_open_access": true,
+      "open_access_status": "gold",
+      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cns.71114",
+      "scimago_cites_per_doc_2y": 6.46,
+      "scimago_year": 2025
+    },
+    {
       "openalex_id": "https://openalex.org/W7202341763",
       "title": "Standard operating procedure for preclinical MRI phantom quality control and automated validation using AIDAqc",
       "authors": "Yagüe B, Kalantari A, Ielacqua GD, Aswendt M",
@@ -129,28 +151,6 @@
       "is_open_access": true,
       "open_access_status": "green",
       "open_access_url": "https://doi.org/10.12751/g-node.s9ezrq"
-    },
-    {
-      "openalex_id": "https://openalex.org/W7162802708",
-      "title": "Dynamic Functional Connectivity Changes in Cortical and Cortico-Striatal Strokes in Mice",
-      "authors": "Mahani FSN, Diedenhofen M, Green C, Wiedermann D, Fink GR, Hoehn M, Aswendt M",
-      "publication_date": "2026-08-01",
-      "journal": "CNS Neuroscience & Therapeutics",
-      "volume": "32",
-      "issue": "8",
-      "pages": "e71114",
-      "doi": "10.1002/cns.71114",
-      "year": 2026,
-      "cited_by_count": 1,
-      "url": "https://doi.org/10.1002/cns.71114",
-      "type": "article",
-      "source_type": "journal",
-      "display_eligible": true,
-      "is_open_access": true,
-      "open_access_status": "gold",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cns.71114",
-      "scimago_cites_per_doc_2y": 6.46,
-      "scimago_year": 2025
     },
     {
       "openalex_id": "https://openalex.org/W7161974726",
@@ -325,7 +325,7 @@
     {
       "openalex_id": "https://openalex.org/W4402912374",
       "title": "Automated quality control of small animal MR neuroimaging data",
-      "authors": "Kalantari A, Shahbazi M, Schneider M, Raikes AC, Frazão VV, Bhattrai A, Carnevale L, Diao Y, Franx BAA, Gammaraccio F, Goncalves L, Lee SD, van Leeuwen EM, Michalek A, Mueller SG, Rivera-Olvera A, Padró D, Selim MK, van der Toorn A, Varriano F, Vrooman RM, Wenk P, Albers HE, Boehm-Sturm P, Budinger E, Canals S, De Santis S, Brinton RD, Dijkhuizen RM, Eixarch E, Forloni G, Grandjean J, Hekmatyar K, Jacobs RE, Jelescu IO, Kurniawan ND, Lembo G, Longo DL, Maria NSS, Micotti E, Muñoz-Moreno E, Ramos-Cabrer P, Reichardt W, Sòria G, Ielacqua GD, Aswendt M",
+      "authors": "Kalantari A, Shahbazi M, Schneider M, Raikes AC, Frazão VV, Bhattrai A, Carnevale L, Diao Y, Franx BAA, Gammaraccio F, Goncalves L, Lee SD, van Leeuwen EMM, Michalek A, Mueller SG, Rivera-Olvera A, Padró D, Selim MK, van der Toorn A, Varriano F, Vrooman RM, Wenk P, Albers HE, Boehm-Sturm P, Budinger E, Canals S, De Santis S, Brinton RD, Dijkhuizen RM, Eixarch E, Forloni G, Grandjean J, Hekmatyar K, Jacobs RE, Jelescu IO, Kurniawan ND, Lembo G, Longo DL, Maria NSS, Micotti E, Muñoz-Moreno E, Ramos-Cabrer P, Reichardt W, Sòria G, Ielacqua GD, Aswendt M",
       "publication_date": "2024-10-17",
       "journal": "Imaging Neuroscience",
       "volume": "2",
@@ -551,7 +551,7 @@
       "pages": "1489-1490",
       "doi": "10.4103/1673-5374.361541",
       "year": 2022,
-      "cited_by_count": 26,
+      "cited_by_count": 27,
       "url": "https://doi.org/10.4103/1673-5374.361541",
       "type": "article",
       "source_type": "journal",
@@ -617,7 +617,7 @@
       "pages": "119110",
       "doi": "10.1016/j.neuroimage.2022.119110",
       "year": 2022,
-      "cited_by_count": 22,
+      "cited_by_count": 23,
       "url": "https://doi.org/10.1016/j.neuroimage.2022.119110",
       "type": "review",
       "source_type": "journal",
@@ -639,7 +639,7 @@
       "pages": "102199",
       "doi": "10.1016/j.pneurobio.2021.102199",
       "year": 2021,
-      "cited_by_count": 55,
+      "cited_by_count": 56,
       "url": "https://doi.org/10.1016/j.pneurobio.2021.102199",
       "type": "article",
       "source_type": "journal",
@@ -771,7 +771,7 @@
       "pages": "113491",
       "doi": "10.1016/j.expneurol.2020.113491",
       "year": 2020,
-      "cited_by_count": 42,
+      "cited_by_count": 44,
       "url": "https://doi.org/10.1016/j.expneurol.2020.113491",
       "type": "review",
       "source_type": "journal",
@@ -859,7 +859,7 @@
       "pages": "5504",
       "doi": "10.1038/s41467-019-13374-0",
       "year": 2019,
-      "cited_by_count": 125,
+      "cited_by_count": 126,
       "url": "https://doi.org/10.1038/s41467-019-13374-0",
       "type": "article",
       "source_type": "journal",
@@ -1051,7 +1051,7 @@
       "title": "Plastic Network Changes During Brain Disease",
       "authors": "Aswendt M, Green C, Hoehn M",
       "publication_date": "2018-01-01",
-      "journal": "Handbook of behavioral neuroscience",
+      "journal": "Handbook of Behavioral Neuroscience",
       "volume": "",
       "issue": "",
       "pages": "415-424",
@@ -1334,7 +1334,7 @@
       "openalex_id": "https://openalex.org/W1958744906",
       "title": "Novel Bimodal Iron Oxide Particles for Efficient Tracking of Human Neural Stem Cells in Vivo",
       "authors": "Aswendt M, Henn N, Michalk S, Schneider G, Steiner M, Bissa U, Dose C, Hoehn M",
-      "publication_date": "2015-08-01",
+      "publication_date": "2015-08-21",
       "journal": "Nanomedicine",
       "volume": "10",
       "issue": "16",
@@ -1509,7 +1509,7 @@
       "title": "Noninvasive Multimodal Imaging of Stem Cell Transplants in the Brain Using Bioluminescence Imaging and Magnetic Resonance Imaging",
       "authors": "Tennstaedt A, Aswendt M, Adamczak JM, Hoehn M",
       "publication_date": "2013-06-04",
-      "journal": "Methods in molecular biology",
+      "journal": "Methods in Molecular Biology",
       "volume": "1052",
       "issue": "",
       "pages": "153-166",
@@ -1675,12 +1675,12 @@
       "open_access_url": ""
     }
   ],
-  "citation_count": 1679,
+  "citation_count": 1685,
   "annual_citations": [
     {
       "year": 2012,
       "count": 7,
-      "width": 3.3
+      "width": 3.2
     },
     {
       "year": 2013,
@@ -1690,66 +1690,66 @@
     {
       "year": 2014,
       "count": 29,
-      "width": 13.5
+      "width": 13.4
     },
     {
       "year": 2015,
       "count": 47,
-      "width": 21.9
+      "width": 21.7
     },
     {
       "year": 2016,
       "count": 76,
-      "width": 35.3
+      "width": 35.0
     },
     {
       "year": 2017,
       "count": 82,
-      "width": 38.1
+      "width": 37.8
     },
     {
       "year": 2018,
       "count": 70,
-      "width": 32.6
+      "width": 32.3
     },
     {
       "year": 2019,
       "count": 116,
-      "width": 54.0
+      "width": 53.5
     },
     {
       "year": 2020,
       "count": 142,
-      "width": 66.0
+      "width": 65.4
     },
     {
       "year": 2021,
       "count": 172,
-      "width": 80.0
+      "width": 79.3
     },
     {
       "year": 2022,
-      "count": 159,
-      "width": 74.0
+      "count": 160,
+      "width": 73.7
     },
     {
       "year": 2023,
       "count": 174,
-      "width": 80.9
+      "width": 80.2
     },
     {
       "year": 2024,
-      "count": 161,
-      "width": 74.9
+      "count": 162,
+      "width": 74.7
     },
     {
       "year": 2025,
-      "count": 215,
+      "count": 217,
       "width": 100.0
     },
     {
       "year": 2026,
-      "count": 215,
+      "count": 217,
       "width": 100.0
     }
   ],
@@ -1758,7 +1758,7 @@
       "openalex_id": "https://openalex.org/W7162802708",
       "title": "Dynamic Functional Connectivity Changes in Cortical and Cortico-Striatal Strokes in Mice",
       "authors": "Mahani FSN, Diedenhofen M, Green C, Wiedermann D, Fink GR, Hoehn M, Aswendt M",
-      "publication_date": "2026-08-01",
+      "publication_date": "2026-08-27",
       "journal": "CNS Neuroscience & Therapeutics",
       "volume": "32",
       "issue": "8",
@@ -1889,7 +1889,7 @@
     {
       "openalex_id": "https://openalex.org/W4402912374",
       "title": "Automated quality control of small animal MR neuroimaging data",
-      "authors": "Kalantari A, Shahbazi M, Schneider M, Raikes AC, Frazão VV, Bhattrai A, Carnevale L, Diao Y, Franx BAA, Gammaraccio F, Goncalves L, Lee SD, van Leeuwen EM, Michalek A, Mueller SG, Rivera-Olvera A, Padró D, Selim MK, van der Toorn A, Varriano F, Vrooman RM, Wenk P, Albers HE, Boehm-Sturm P, Budinger E, Canals S, De Santis S, Brinton RD, Dijkhuizen RM, Eixarch E, Forloni G, Grandjean J, Hekmatyar K, Jacobs RE, Jelescu IO, Kurniawan ND, Lembo G, Longo DL, Maria NSS, Micotti E, Muñoz-Moreno E, Ramos-Cabrer P, Reichardt W, Sòria G, Ielacqua GD, Aswendt M",
+      "authors": "Kalantari A, Shahbazi M, Schneider M, Raikes AC, Frazão VV, Bhattrai A, Carnevale L, Diao Y, Franx BAA, Gammaraccio F, Goncalves L, Lee SD, van Leeuwen EMM, Michalek A, Mueller SG, Rivera-Olvera A, Padró D, Selim MK, van der Toorn A, Varriano F, Vrooman RM, Wenk P, Albers HE, Boehm-Sturm P, Budinger E, Canals S, De Santis S, Brinton RD, Dijkhuizen RM, Eixarch E, Forloni G, Grandjean J, Hekmatyar K, Jacobs RE, Jelescu IO, Kurniawan ND, Lembo G, Longo DL, Maria NSS, Micotti E, Muñoz-Moreno E, Ramos-Cabrer P, Reichardt W, Sòria G, Ielacqua GD, Aswendt M",
       "publication_date": "2024-10-17",
       "journal": "Imaging Neuroscience",
       "volume": "2",
@@ -2073,7 +2073,7 @@
       "pages": "1489-1490",
       "doi": "10.4103/1673-5374.361541",
       "year": 2022,
-      "cited_by_count": 26,
+      "cited_by_count": 27,
       "url": "https://doi.org/10.4103/1673-5374.361541",
       "type": "article",
       "source_type": "journal",
@@ -2117,7 +2117,7 @@
       "pages": "119110",
       "doi": "10.1016/j.neuroimage.2022.119110",
       "year": 2022,
-      "cited_by_count": 22,
+      "cited_by_count": 23,
       "url": "https://doi.org/10.1016/j.neuroimage.2022.119110",
       "type": "review",
       "source_type": "journal",
@@ -2139,7 +2139,7 @@
       "pages": "102199",
       "doi": "10.1016/j.pneurobio.2021.102199",
       "year": 2021,
-      "cited_by_count": 55,
+      "cited_by_count": 56,
       "url": "https://doi.org/10.1016/j.pneurobio.2021.102199",
       "type": "article",
       "source_type": "journal",
@@ -2227,7 +2227,7 @@
       "pages": "113491",
       "doi": "10.1016/j.expneurol.2020.113491",
       "year": 2020,
-      "cited_by_count": 42,
+      "cited_by_count": 44,
       "url": "https://doi.org/10.1016/j.expneurol.2020.113491",
       "type": "review",
       "source_type": "journal",
@@ -2315,7 +2315,7 @@
       "pages": "5504",
       "doi": "10.1038/s41467-019-13374-0",
       "year": 2019,
-      "cited_by_count": 125,
+      "cited_by_count": 126,
       "url": "https://doi.org/10.1038/s41467-019-13374-0",
       "type": "article",
       "source_type": "journal",
@@ -2507,7 +2507,7 @@
       "title": "Plastic Network Changes During Brain Disease",
       "authors": "Aswendt M, Green C, Hoehn M",
       "publication_date": "2018-01-01",
-      "journal": "Handbook of behavioral neuroscience",
+      "journal": "Handbook of Behavioral Neuroscience",
       "volume": "",
       "issue": "",
       "pages": "415-424",
@@ -2724,7 +2724,7 @@
       "openalex_id": "https://openalex.org/W1958744906",
       "title": "Novel Bimodal Iron Oxide Particles for Efficient Tracking of Human Neural Stem Cells in Vivo",
       "authors": "Aswendt M, Henn N, Michalk S, Schneider G, Steiner M, Bissa U, Dose C, Hoehn M",
-      "publication_date": "2015-08-01",
+      "publication_date": "2015-08-21",
       "journal": "Nanomedicine",
       "volume": "10",
       "issue": "16",
@@ -2877,7 +2877,7 @@
       "title": "Noninvasive Multimodal Imaging of Stem Cell Transplants in the Brain Using Bioluminescence Imaging and Magnetic Resonance Imaging",
       "authors": "Tennstaedt A, Aswendt M, Adamczak JM, Hoehn M",
       "publication_date": "2013-06-04",
-      "journal": "Methods in molecular biology",
+      "journal": "Methods in Molecular Biology",
       "volume": "1052",
       "issue": "",
       "pages": "153-166",
@@ -2983,7 +2983,7 @@
       "scimago_year": 2025
     }
   ],
-  "report_citation_count": 1615,
+  "report_citation_count": 1620,
   "report_url": "/pdf/citations-latest.pdf",
   "csv_url": "/data/publications.csv"
 }
